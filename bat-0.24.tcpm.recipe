@@ -1,0 +1,5 @@
+NAME=bat
+VERSION=0.24
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/bat-0.24.tcpm
+DEPS=""
