@@ -1,5 +1,5 @@
 NAME=lsof
 VERSION=4.95
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/lsof-4.95.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/lsof-4.95.tcpm
 DEPS=""
