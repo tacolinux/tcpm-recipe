@@ -1,0 +1,5 @@
+NAME=xfce-plugins
+VERSION=4.18
+TYPE=binary
+URL=https://github.com/tacolinux/tcpm-main/raw/main/xfce-plugins-4.18.tcpm
+DEPS=""
