@@ -1,0 +1,5 @@
+NAME=openjdk
+VERSION=21
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/openjdk-21.tcpm
+DEPS=""
