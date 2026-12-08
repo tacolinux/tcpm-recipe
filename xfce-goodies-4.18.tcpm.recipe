@@ -1,0 +1,5 @@
+NAME=xfce-goodies
+VERSION=4.18
+TYPE=binary
+URL=https://github.com/tacolinux/tcpm-main/raw/main/xfce-goodies-4.18.tcpm
+DEPS=""
