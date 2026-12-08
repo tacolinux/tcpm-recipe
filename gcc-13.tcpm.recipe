@@ -1,0 +1,5 @@
+NAME=gcc
+VERSION=13
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/gcc-13.tcpm
+DEPS=""
