@@ -1,0 +1,5 @@
+NAME=tcpdump
+VERSION=4.99
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/tcpdump-4.99.tcpm
+DEPS=""
