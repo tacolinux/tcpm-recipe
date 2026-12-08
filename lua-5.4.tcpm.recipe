@@ -1,5 +1,5 @@
 NAME=lua
 VERSION=5.4
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/lua-5.4.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/lua-5.4.tcpm
 DEPS=""
