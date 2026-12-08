@@ -1,0 +1,5 @@
+NAME=vim
+VERSION=9.1
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/vim-9.1.tcpm
+DEPS=""
