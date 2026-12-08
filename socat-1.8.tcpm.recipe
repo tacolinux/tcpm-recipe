@@ -1,0 +1,5 @@
+NAME=socat
+VERSION=1.8
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/socat-1.8.tcpm
+DEPS=""
