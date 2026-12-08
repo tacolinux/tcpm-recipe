@@ -1,5 +1,5 @@
 NAME=whois
 VERSION=5.5
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/whois-5.5.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/whois-5.5.tcpm
 DEPS=""
