@@ -1,0 +1,5 @@
+NAME=herbstluftwm
+VERSION=0.9
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/herbstluftwm-0.9.tcpm
+DEPS=""
