@@ -1,5 +1,5 @@
 NAME=nano
 VERSION=7.2
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/nano-7.2.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/nano-7.2.tcpm
 DEPS=""
