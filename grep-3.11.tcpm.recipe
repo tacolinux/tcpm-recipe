@@ -1,5 +1,5 @@
 NAME=grep
 VERSION=3.11
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/grep-3.11.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/grep-3.11.tcpm
 DEPS=""
