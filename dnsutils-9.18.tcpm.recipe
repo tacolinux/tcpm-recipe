@@ -1,5 +1,5 @@
 NAME=dnsutils
 VERSION=9.18
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/dnsutils-9.18.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/dnsutils-9.18.tcpm
 DEPS=""
