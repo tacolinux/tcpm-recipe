@@ -1,5 +1,5 @@
 NAME=xz
 VERSION=5.6
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/xz-5.6.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/xz-5.6.tcpm
 DEPS=""
