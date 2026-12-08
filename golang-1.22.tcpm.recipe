@@ -1,5 +1,5 @@
 NAME=golang
 VERSION=1.22
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/golang-1.22.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/golang-1.22.tcpm
 DEPS=""
