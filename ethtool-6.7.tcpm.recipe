@@ -1,0 +1,5 @@
+NAME=ethtool
+VERSION=6.7
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/ethtool-6.7.tcpm
+DEPS=""
