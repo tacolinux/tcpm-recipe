@@ -1,5 +1,5 @@
 NAME=ncdu
 VERSION=1.19
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/ncdu-1.19.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/ncdu-1.19.tcpm
 DEPS=""
