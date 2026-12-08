@@ -1,5 +1,5 @@
 NAME=openssl
 VERSION=3.0
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/openssl-3.0.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/openssl-3.0.tcpm
 DEPS=""
