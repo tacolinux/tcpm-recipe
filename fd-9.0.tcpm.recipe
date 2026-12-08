@@ -1,0 +1,5 @@
+NAME=fd
+VERSION=9.0
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/fd-9.0.tcpm
+DEPS=""
