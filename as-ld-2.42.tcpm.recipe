@@ -1,0 +1,5 @@
+NAME=as-ld
+VERSION=2.42
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/as-ld-2.42.tcpm
+DEPS=""
