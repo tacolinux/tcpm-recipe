@@ -1,0 +1,5 @@
+NAME=sway
+VERSION=1.9
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/sway-1.9.tcpm
+DEPS=""
