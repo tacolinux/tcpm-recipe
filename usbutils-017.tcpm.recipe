@@ -1,0 +1,5 @@
+NAME=usbutils
+VERSION=017
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/usbutils-017.tcpm
+DEPS=""
