@@ -1,0 +1,5 @@
+NAME=nodejs
+VERSION=18
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/nodejs-18.tcpm
+DEPS=""
