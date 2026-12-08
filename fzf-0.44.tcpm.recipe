@@ -1,5 +1,5 @@
 NAME=fzf
 VERSION=0.44
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/fzf-0.44.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/fzf-0.44.tcpm
 DEPS=""
