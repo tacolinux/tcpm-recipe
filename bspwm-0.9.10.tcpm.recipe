@@ -1,0 +1,5 @@
+NAME=bspwm
+VERSION=0.9.10
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/bspwm-0.9.10.tcpm
+DEPS=""
