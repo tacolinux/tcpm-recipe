@@ -1,0 +1,5 @@
+NAME=tar
+VERSION=1.35
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/tar-1.35.tcpm
+DEPS=""
