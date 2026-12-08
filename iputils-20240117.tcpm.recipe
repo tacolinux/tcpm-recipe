@@ -1,5 +1,5 @@
 NAME=iputils
 VERSION=20240117
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/iputils-20240117.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/iputils-20240117.tcpm
 DEPS=""
