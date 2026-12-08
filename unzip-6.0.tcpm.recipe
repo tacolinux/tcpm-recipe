@@ -1,5 +1,5 @@
 NAME=unzip
 VERSION=6.0
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/unzip-6.0.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/unzip-6.0.tcpm
 DEPS=""
