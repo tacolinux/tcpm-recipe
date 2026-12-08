@@ -1,0 +1,5 @@
+NAME=xmonad
+VERSION=0.17
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/xmonad-0.17.tcpm
+DEPS=""
