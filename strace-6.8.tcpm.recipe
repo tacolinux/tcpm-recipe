@@ -1,0 +1,5 @@
+NAME=strace
+VERSION=6.8
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/strace-6.8.tcpm
+DEPS=""
