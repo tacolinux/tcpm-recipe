@@ -1,0 +1,5 @@
+NAME=btop
+VERSION=1.3
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/btop-1.3.tcpm
+DEPS=""
