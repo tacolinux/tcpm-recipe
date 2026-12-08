@@ -1,0 +1,5 @@
+NAME=wget
+VERSION=1.21
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/wget-1.21.tcpm
+DEPS=""
