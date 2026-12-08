@@ -1,5 +1,5 @@
 NAME=awesome
 VERSION=4.3
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/awesome-4.3.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/awesome-4.3.tcpm
 DEPS=""
