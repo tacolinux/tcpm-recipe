@@ -1,0 +1,5 @@
+NAME=zsh
+VERSION=5.9
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/zsh-5.9.tcpm
+DEPS=""
