@@ -1,0 +1,5 @@
+NAME=zip
+VERSION=3.0
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/zip-3.0.tcpm
+DEPS=""
