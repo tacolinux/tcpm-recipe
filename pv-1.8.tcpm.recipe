@@ -1,0 +1,5 @@
+NAME=pv
+VERSION=1.8
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/pv-1.8.tcpm
+DEPS=""
