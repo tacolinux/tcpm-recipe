@@ -1,0 +1,5 @@
+NAME=cmake
+VERSION=3.28
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/cmake-3.28.tcpm
+DEPS=""
