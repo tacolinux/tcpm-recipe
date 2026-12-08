@@ -1,0 +1,5 @@
+NAME=pciutils
+VERSION=3.10
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/pciutils-3.10.tcpm
+DEPS=""
