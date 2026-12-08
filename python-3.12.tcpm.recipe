@@ -1,0 +1,5 @@
+NAME=python
+VERSION=3.12
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/python-3.12.tcpm
+DEPS=""
