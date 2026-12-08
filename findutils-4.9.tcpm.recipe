@@ -1,0 +1,5 @@
+NAME=findutils
+VERSION=4.9
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/findutils-4.9.tcpm
+DEPS=""
