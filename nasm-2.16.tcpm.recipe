@@ -1,0 +1,5 @@
+NAME=nasm
+VERSION=2.16
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/nasm-2.16.tcpm
+DEPS=""
