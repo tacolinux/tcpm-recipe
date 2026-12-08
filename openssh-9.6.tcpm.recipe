@@ -1,0 +1,5 @@
+NAME=openssh
+VERSION=9.6
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/openssh-9.6.tcpm
+DEPS=""
