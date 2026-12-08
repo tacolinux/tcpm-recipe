@@ -1,0 +1,5 @@
+NAME=i3
+VERSION=4.23
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/i3-4.23.tcpm
+DEPS=""
