@@ -1,5 +1,5 @@
 NAME=xfce
 VERSION=4.18
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/xfce-4.18.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/xfce-4.18.tcpm
 DEPS=""
