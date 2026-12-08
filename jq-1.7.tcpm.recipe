@@ -1,0 +1,5 @@
+NAME=jq
+VERSION=1.7
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/jq-1.7.tcpm
+DEPS=""
