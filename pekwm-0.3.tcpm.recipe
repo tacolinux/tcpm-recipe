@@ -1,0 +1,5 @@
+NAME=pekwm
+VERSION=0.3
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/pekwm-0.3.tcpm
+DEPS=""
