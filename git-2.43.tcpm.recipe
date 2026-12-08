@@ -1,5 +1,5 @@
 NAME=git
 VERSION=2.43
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/git-2.43.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/git-2.43.tcpm
 DEPS=""
