@@ -1,0 +1,5 @@
+NAME=twm
+VERSION=1.0
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/twm-1.0.tcpm
+DEPS=""
