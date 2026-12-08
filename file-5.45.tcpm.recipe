@@ -1,5 +1,5 @@
 NAME=file
 VERSION=5.45
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/file-5.45.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/file-5.45.tcpm
 DEPS=""
