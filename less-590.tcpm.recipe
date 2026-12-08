@@ -1,0 +1,5 @@
+NAME=less
+VERSION=590
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/less-590.tcpm
+DEPS=""
