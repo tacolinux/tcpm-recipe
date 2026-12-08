@@ -1,5 +1,5 @@
 NAME=cwm
 VERSION=7.1
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/cwm-7.1.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/cwm-7.1.tcpm
 DEPS=""
