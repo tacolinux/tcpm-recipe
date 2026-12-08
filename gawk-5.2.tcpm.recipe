@@ -1,0 +1,5 @@
+NAME=gawk
+VERSION=5.2
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/gawk-5.2.tcpm
+DEPS=""
