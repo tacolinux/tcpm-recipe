@@ -1,5 +1,5 @@
 NAME=pkg-config
 VERSION=1.8
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/pkg-config-1.8.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/pkg-config-1.8.tcpm
 DEPS=""
