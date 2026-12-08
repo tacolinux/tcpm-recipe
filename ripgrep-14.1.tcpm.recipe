@@ -1,0 +1,5 @@
+NAME=ripgrep
+VERSION=14.1
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/ripgrep-14.1.tcpm
+DEPS=""
