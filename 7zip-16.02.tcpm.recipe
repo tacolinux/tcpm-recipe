@@ -1,0 +1,5 @@
+NAME=7zip
+VERSION=16.02
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/7zip-16.02.tcpm
+DEPS=""
