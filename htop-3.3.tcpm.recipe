@@ -1,0 +1,5 @@
+NAME=htop
+VERSION=3.3
+TYPE=binary
+URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/htop-3.3.tcpm
+DEPS=""
