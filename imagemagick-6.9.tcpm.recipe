@@ -1,5 +1,5 @@
 NAME=imagemagick
 VERSION=6.9
 TYPE=binary
-URL=https://raw.githubusercontent.com/tacolinux/tcpm-main/main/imagemagick-6.9.tcpm
+URL=https://github.com/tacolinux/tcpm-main/raw/main/imagemagick-6.9.tcpm
 DEPS=""
