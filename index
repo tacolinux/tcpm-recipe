@@ -78,7 +78,8 @@ vim|vim-9.1.tcpm.recipe|9.1
 wget|wget-1.21.tcpm.recipe|1.21
 whois|whois-5.5.tcpm.recipe|5.5
 xfce|xfce-4.18.tcpm.recipe|4.18
-xfce-goodies|xfce-goodies-4.18.tcpm.recipe|4.18
+xfce-apps|xfce-apps-4.18.tcpm.recipe|4.18
+xfce-plugins|xfce-plugins-4.18.tcpm.recipe|4.18
 xmonad|xmonad-0.17.tcpm.recipe|0.17
 xz|xz-5.6.tcpm.recipe|5.6
 zip|zip-3.0.tcpm.recipe|3.0
